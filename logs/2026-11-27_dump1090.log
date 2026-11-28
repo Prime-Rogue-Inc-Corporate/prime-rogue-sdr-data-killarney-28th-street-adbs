@@ -1,0 +1,1140 @@
+﻿---------------------------------------------------------------------------------
+20:40:49.968: Starting: c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\dump1090.exe
+              Build info: Microsoft cl 19.44.35228, built on: 12 Sep 2026
+
+20:40:50.330: Force updating 'c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv' since it does not exist.
+20:40:50.330: File 'c:\Users\kevin\AppData\Local\Temp\dump1090\aircraft-database-temp.zip' doesn't exist (or is truncated). Forcing a download.
+20:40:50.330: Force updating 'c:\Users\kevin\AppData\Local\Temp\dump1090\aircraft-database-temp.zip' from 'https://s3.opensky-network.org/data-samples/metadata/aircraftDatabase.zip'
+20:40:55.550: Copied 'c:\Users\kevin\AppData\Local\Temp\dump1090\aircraft-database-temp.csv' -> 'c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv'
+20:40:55.558: Deleting 'c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv.sqlite' to force a rebuild in 'aircraft_load_CSV()'
+20:40:55.559: using Sqlite file: "c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv.sqlite".
+20:40:55.559: Loading 'c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv' will take some time.
+20:40:58.007: Creating SQL-database 'c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv.sqlite'... 20:40:59.776: Created 519998 records
+20:40:59.930: Found 1 device(s):
+20:40:59.943: 0: Nooelec    NESDR Nano 3         SN: stx:1090:0 (currently selected)
+20:41:00.641: Supported gains: 0.0, 3.4, 6.8, 10.2, 13.7, 17.1, 20.7, 24.0, 27.8, 31.2, 34.6, 38.2, 41.6, 45.3, 48.8, 52.7.
+20:41:00.702: Tuner gain set to 31 dB.
+20:41:00.854: Tuned to 1090.000 MHz.
+20:41:00.854: Gain reported by device: 31.20 dB.
+20:41:00.867: Modes.rtlsdr.index:      0 (name: '<none>')
+              Modes.sdrplay.index:    -1 (name: '<none>')
+              Modes.sample_rate:      2.4 MS/s
+              Modes.rtltcp.remote:    <none>
+              Modes.selected_dev:     NESDR Nano 3 (Nooelec)
+              Modes.bytes_per_sample: 2
+              Modes.trailing_samples: 326
+              Modes.input_format:     1 / INPUT_UC8
+              Modes.DC_filter:        1
+              Modes.measure_noise:    1
+              Modes.phase_enhance:    0
+              Modes.demod_func:       demod_2400()
+              Modes.FIFO_bufs:        25
+              Modes.FIFO_acquire_ms:  25
+              Modes.FIFO_dequeue_ms:  25
+              Using converter:        convert_uc8_generic(), 'UC8, float path'
+
+20:41:00.876: Ignoring the 'homepos' config value since we use the 'Windows Location API': Latitude: 49.24670400, Longitude: -123.05334500.
+20:41:00.876: Modes.home_pos: 123.0533450 W, 49.2467040 N, Modes.home_pos_hulc=0
+20:43:18.809: Caught SIGINT, shutting down ...
+20:43:18.927: rtlsdr_read_async(): rc: 0/995: The I/O operation has been aborted because of either a thread exit or an application request.
+               
+20:43:18.939: Decoder statistics:
+20:43:18.939:      2525 FIFO enqueue events (16.9/sec).
+20:43:18.939:      2525 FIFO dequeue events (16.9/sec).
+20:43:18.939:         0 FIFO full events (0.00%).
+20:43:18.939:     1.9 M valid preambles.
+20:43:18.939:    317111 demodulated after phase correction.
+20:43:18.939:        18 demodulated with 0 errors.
+20:43:18.939:         0 with CRC okay.
+20:43:18.939:        18 with CRC failure.
+20:43:18.939:         0 messages with 1 bit errors fixed.
+20:43:18.939:         0 messages with 2 bit errors fixed.
+20:43:18.939:         0 errors corrected (0 + 0).
+20:43:18.939:         0 total usable messages (0 + 0).
+20:43:18.939:         0 unrecognized ME types:
+               
+20:43:18.939: Aircrafts statistics:
+20:43:18.939:         0 unique aircrafts:
+20:43:18.939:         0 in CSV-file.
+20:43:18.939:         0 in BIN-file.
+20:43:18.939:         0 in SQL-file.
+               
+20:43:18.939: Airports statistics:
+20:43:18.939:    57421 CSV records in list.
+20:43:18.939:        0 API records in list (0 dead).
+20:43:18.939:        0 API requests sent. 0 received (HTTP 404: 0)
+20:43:18.939:        0 API records cached. Used 0 times.
+
+---------------------------------------------------------------------------------
+20:47:47.639: Starting: c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\dump1090.exe --net --interactive
+              Build info: Microsoft cl 19.44.35228, built on: 12 Sep 2026
+
+20:47:48.016: using Sqlite file: "c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv.sqlite".
+20:47:48.164: Do not redirect 'stdout' in interactive mode.
+Do 'c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\dump1090.exe [options] 2> file` instead.
+20:47:48.168: pair_content():
+              pair[1] -> fg:  7, bg:   1
+              pair[2] -> fg:  2, bg:   1
+              pair[3] -> fg:  4, bg:   1
+              pair[4] -> fg:  6, bg:   2
+              pair[5] -> fg:  0, bg:   7
+              pair[6] -> fg: 15, bg: 254
+
+---------------------------------------------------------------------------------
+20:49:02.407: Starting: c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\dump1090.exe --net --interactive
+              Build info: Microsoft cl 19.44.35228, built on: 12 Sep 2026
+
+20:49:02.783: using Sqlite file: "c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv.sqlite".
+20:49:02.930: pair_content():
+              pair[1] -> fg:  7, bg:   1
+              pair[2] -> fg:  2, bg:   1
+              pair[3] -> fg:  4, bg:   1
+              pair[4] -> fg:  6, bg:   2
+              pair[5] -> fg: 15, bg:  27
+              pair[6] -> fg: 15, bg: 254
+20:49:02.933: Found 1 device(s):
+20:49:02.947: 0: Nooelec    NESDR Nano 3         SN: stx:1090:0 (currently selected)
+20:49:03.646: Supported gains: 0.0, 3.4, 6.8, 10.2, 13.7, 17.1, 20.7, 24.0, 27.8, 31.2, 34.6, 38.2, 41.6, 45.3, 48.8, 52.7.
+20:49:03.706: Tuner gain set to 31 dB.
+20:49:03.858: Tuned to 1090.000 MHz.
+20:49:03.858: Gain reported by device: 31.20 dB.
+20:49:03.871: Modes.rtlsdr.index:      0 (name: '<none>')
+              Modes.sdrplay.index:    -1 (name: '<none>')
+              Modes.sample_rate:      2.4 MS/s
+              Modes.rtltcp.remote:    <none>
+              Modes.selected_dev:     NESDR Nano 3 (Nooelec)
+              Modes.bytes_per_sample: 2
+              Modes.trailing_samples: 326
+              Modes.input_format:     1 / INPUT_UC8
+              Modes.DC_filter:        1
+              Modes.measure_noise:    1
+              Modes.phase_enhance:    0
+              Modes.demod_func:       demod_2400()
+              Modes.FIFO_bufs:        25
+              Modes.FIFO_acquire_ms:  25
+              Modes.FIFO_dequeue_ms:  25
+              Using converter:        convert_uc8_generic(), 'UC8, float path'
+
+20:49:03.979: Added 0 IPv4 and 0 IPv6 addresses to deny.
+              IPv4 DNS: udp://64.59.135.133:53
+              IPv6 DNS: udp://[2607:f8b0:400a:802::200e]:53
+20:49:04.007: Modes.home_pos: 1.0000000 W, 1.0000000 S, Modes.home_pos_hulc=0
+20:49:07.015: Ignoring the 'homepos' config value since we use the 'Windows Location API': Latitude: 49.24670400, Longitude: -123.05334500.
+20:51:40.257: CPR: C05186: global distance check failed (50.996,-114.196), max dist 500.0km, actual 660.3km
+20:51:40.540: plane C05186 entering
+20:53:33.588: plane C05186 leaving. call-sign: ?, active for 2 min, alt: 3191 m, dist: -/- (EST) km
+20:54:04.121: dumped 0 LIVE records to cache.
+20:56:44.631: plane C01EC6 entering
+20:57:50.703: plane C01EC6 leaving. call-sign: ?, active for 1 min, alt: 2650 m, dist: -/- (EST) km
+20:58:10.001: Caught SIGINT, shutting down ...
+20:58:10.119: rtlsdr_read_async(): rc: 0/995: The I/O operation has been aborted because of either a thread exit or an application request.
+               
+20:58:10.130: Decoder statistics:
+20:58:10.130:      9997 FIFO enqueue events (18.3/sec).
+20:58:10.130:      9997 FIFO dequeue events (18.3/sec).
+20:58:10.130:         0 FIFO full events (0.00%).
+20:58:10.130:     7.1 M valid preambles.
+20:58:10.130:     1.2 M demodulated after phase correction.
+20:58:10.130:        91 demodulated with 0 errors.
+20:58:10.130:        14 with CRC okay.
+20:58:10.130:        67 with CRC failure.
+20:58:10.130:         7 messages with 1 bit errors fixed.
+20:58:10.130:         3 messages with 2 bit errors fixed.
+20:58:10.130:        10 errors corrected (7 + 3).
+20:58:10.130:        24 total usable messages (14 + 10).
+20:58:10.130:         0 unrecognized ME types:
+               
+20:58:10.130: Aircrafts statistics:
+20:58:10.130:         3 unique aircrafts:
+20:58:10.130:         0 in CSV-file.
+20:58:10.130:         0 in BIN-file.
+20:58:10.130:         3 in SQL-file.
+               
+20:58:10.130: Airports statistics:
+20:58:10.130:    57421 CSV records in list.
+20:58:10.130:        0 API records in list (0 dead).
+20:58:10.130:        0 API requests sent. 0 received (HTTP 404: 0)
+20:58:10.130:        0 API records cached. Used 0 times.
+               
+20:58:10.130: Network statistics:
+20:58:10.130:   Raw TCP output (tcp://0.0.0.0:30002):
+20:58:10.130:     Nothing.
+               
+20:58:10.130:   SBS TCP output (tcp://0.0.0.0:30003):
+20:58:10.130:     Nothing.
+               
+20:58:10.130:   HTTP4 server (tcp://0.0.0.0:8080):
+20:58:10.130:     Nothing.
+               
+20:58:10.131:   HTTP6 server (tcp://[::]:8080):
+20:58:10.131:      4229744 bytes sent.
+20:58:10.131:        76586 bytes recv.
+20:58:10.131:          125 HTTP GET requests received.
+20:58:10.131:            1 HTTP 301 replies sent.
+20:58:10.131:            0 HTTP 400 replies sent.
+20:58:10.131:            0 HTTP 404 replies sent.
+20:58:10.131:            0 HTTP/WebSocket upgrades.
+20:58:10.131:            0 HTP/TLS handshakes.
+20:58:10.131:           38 server connection "keep-alive".
+20:58:10.131:          125 client connection "keep-alive".
+20:58:10.131:            8 client connections accepted.
+20:58:10.131:            0 client connections removed.
+20:58:10.131:            0 client connections unknown.
+20:58:10.131:            1 client(s) now.
+20:58:10.131:            1 unique client(s):
+                         [::1]
+               
+20:58:10.131:   DNS client (none):
+20:58:10.131:     Nothing.
+               
+20:58:10.131:   SBS TCP input (none):
+20:58:10.131:     nothing.
+               
+20:58:10.131:   Raw TCP input (tcp://0.0.0.0:30001):
+20:58:10.131:     nothing.
+               
+20:58:10.131:   RTL_TCP input (none):
+20:58:10.131:     nothing.
+               
+20:58:10.131:   WebSock client (none):
+20:58:10.131:     nothing.
+
+---------------------------------------------------------------------------------
+20:58:14.244: Starting: c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\dump1090.exe --net --interactive
+              Build info: Microsoft cl 19.44.35228, built on: 12 Sep 2026
+
+20:58:14.617: using Sqlite file: "c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv.sqlite".
+20:58:14.763: pair_content():
+              pair[1] -> fg:  7, bg:   1
+              pair[2] -> fg:  2, bg:   1
+              pair[3] -> fg:  4, bg:   1
+              pair[4] -> fg:  6, bg:   2
+              pair[5] -> fg: 15, bg:  27
+              pair[6] -> fg: 15, bg: 254
+20:58:14.767: Found 1 device(s):
+20:58:14.780: 0: Nooelec    NESDR Nano 3         SN: stx:1090:0 (currently selected)
+20:58:15.479: Supported gains: 0.0, 3.4, 6.8, 10.2, 13.7, 17.1, 20.7, 24.0, 27.8, 31.2, 34.6, 38.2, 41.6, 45.3, 48.8, 52.7.
+20:58:15.539: Tuner gain set to 53 dB.
+20:58:15.692: Tuned to 1090.000 MHz.
+20:58:15.692: Gain reported by device: 52.70 dB.
+20:58:15.704: Modes.rtlsdr.index:      0 (name: '<none>')
+              Modes.sdrplay.index:    -1 (name: '<none>')
+              Modes.sample_rate:      2.4 MS/s
+              Modes.rtltcp.remote:    <none>
+              Modes.selected_dev:     NESDR Nano 3 (Nooelec)
+              Modes.bytes_per_sample: 2
+              Modes.trailing_samples: 326
+              Modes.input_format:     1 / INPUT_UC8
+              Modes.DC_filter:        1
+              Modes.measure_noise:    1
+              Modes.phase_enhance:    0
+              Modes.demod_func:       demod_2400()
+              Modes.FIFO_bufs:        25
+              Modes.FIFO_acquire_ms:  25
+              Modes.FIFO_dequeue_ms:  25
+              Using converter:        convert_uc8_generic(), 'UC8, float path'
+
+20:58:15.799: Added 0 IPv4 and 0 IPv6 addresses to deny.
+              IPv4 DNS: udp://64.59.135.133:53
+              IPv6 DNS: udp://[2607:f8b0:400a:802::200e]:53
+20:58:15.819: Modes.home_pos: 114.1240000 W, 51.0320000 N, Modes.home_pos_hulc=0
+21:03:15.832: dumped 0 LIVE records to cache.
+21:08:15.928: dumped 0 LIVE records to cache.
+21:13:16.031: dumped 0 LIVE records to cache.
+21:18:16.134: dumped 0 LIVE records to cache.
+21:23:16.243: dumped 0 LIVE records to cache.
+21:28:16.327: dumped 0 LIVE records to cache.
+21:33:16.469: dumped 0 LIVE records to cache.
+21:38:16.562: dumped 0 LIVE records to cache.
+21:43:16.664: dumped 0 LIVE records to cache.
+21:48:16.745: dumped 0 LIVE records to cache.
+21:53:16.898: dumped 0 LIVE records to cache.
+21:58:16.986: dumped 0 LIVE records to cache.
+22:03:17.065: dumped 0 LIVE records to cache.
+22:08:17.281: dumped 0 LIVE records to cache.
+22:13:17.284: dumped 0 LIVE records to cache.
+22:18:17.492: dumped 0 LIVE records to cache.
+22:23:17.590: dumped 0 LIVE records to cache.
+22:24:00.180: plane C080A3 entering
+22:24:59.168: plane C080A3 leaving. call-sign: ?, active for 59.8 s, alt: - m, dist: -/- (EST) km
+22:28:17.626: dumped 0 LIVE records to cache.
+22:33:17.788: dumped 0 LIVE records to cache.
+22:38:17.825: dumped 0 LIVE records to cache.
+22:43:17.937: dumped 0 LIVE records to cache.
+22:48:17.972: dumped 0 LIVE records to cache.
+22:53:18.079: dumped 0 LIVE records to cache.
+22:58:18.182: dumped 0 LIVE records to cache.
+23:03:16.363: plane C07F38 entering
+23:03:18.281: dumped 0 LIVE records to cache.
+23:06:09.426: plane C07F38 leaving. call-sign: ?, active for 3 min, alt: 2970 m, dist: 3.9/4.2 (EST) km
+23:08:18.323: dumped 0 LIVE records to cache.
+23:08:23.789: plane C035CC entering
+23:08:24.871: plane C035CC, call-sign: WJA267, "YYC -> YYJ" (Calgary -> Victoria, 522.853 ms).
+23:09:58.816: plane C05BD2 entering
+23:10:12.735: plane C035CC leaving. call-sign: WJA267, active for 2 min, alt: 3732 m, dist: 8.4/8.6 (EST) km
+23:10:24.479: plane C05BD2, call-sign: ACA226, "YVR -> YYC" (Vancouver -> Calgary, 257.602 ms).
+23:12:10.150: plane C05BD2 leaving. call-sign: ACA226, active for 2 min, alt: 3221 m, dist: 5.7/5.8 (EST) km
+23:13:18.415: dumped 2 LIVE records to cache.
+23:18:18.517: dumped 2 LIVE records to cache.
+23:23:18.570: dumped 2 LIVE records to cache.
+23:28:18.669: dumped 2 LIVE records to cache.
+23:33:18.779: dumped 2 LIVE records to cache.
+23:38:18.867: dumped 2 LIVE records to cache.
+23:43:18.970: dumped 2 LIVE records to cache.
+23:48:19.076: dumped 2 LIVE records to cache.
+23:53:19.118: dumped 2 LIVE records to cache.
+23:54:29.571: plane C01A05 entering
+23:55:28.564: plane C01A05 leaving. call-sign: ?, active for 59.7 s, alt: 2818 m, dist: 3.6/- (EST) km
+23:58:19.235: dumped 2 LIVE records to cache.
+2026/11/26:
+00:00:56.191: plane C0809D entering
+00:01:27.036: plane C05095 entering
+00:02:24.395: plane C05095, call-sign: WEN3277, "YYC -> YXX" (Calgary -> Abbotsford, 325.971 ms).
+00:02:53.878: plane C0809D leaving. call-sign: ?, active for 2 min, alt: 3366 m, dist: 7.8/7.9 (EST) km
+00:03:10.262: plane C07F38 entering
+00:03:19.276: dumped 3 LIVE records to cache.
+00:04:09.790: plane C05095 leaving. call-sign: WEN3277, active for 3 min, alt: 3876 m, dist: 7.6/8.1 (EST) km
+00:05:11.225: plane C07F38 leaving. call-sign: ?, active for 2 min, alt: 3237 m, dist: 5.1/5.3 (EST) km
+00:07:26.948: plane C02F21 entering
+00:08:19.375: dumped 3 LIVE records to cache.
+00:09:12.624: plane C02F21 leaving. call-sign: ?, active for 2 min, alt: 3754 m, dist: 8.0/8.3 (EST) km
+00:11:52.155: plane C07F32 entering
+00:12:19.458: plane C07F32, call-sign: WEN3487, "YYC -> YKA" (Calgary -> Kamloops, 311.570 ms).
+00:13:19.534: dumped 4 LIVE records to cache.
+00:14:30.533: plane C01EC6 entering
+00:15:06.301: plane C07F32 leaving. call-sign: WEN3487, active for 3 min, alt: 4006 m, dist: 5.7/5.9 (EST) km
+00:16:38.048: plane C01EC6 leaving. call-sign: ?, active for 2 min, alt: 2894 m, dist: 3.1/3.2 (EST) km
+00:18:19.631: dumped 4 LIVE records to cache.
+00:23:19.736: dumped 4 LIVE records to cache.
+00:28:19.840: dumped 4 LIVE records to cache.
+00:32:56.194: plane 4B76F2 entering
+00:33:19.947: dumped 4 LIVE records to cache.
+00:33:55.170: plane 4B76F2 leaving. call-sign: ?, Military, active for 59.3 s, alt: - m, dist: -/- (EST) km
+00:38:20.037: dumped 4 LIVE records to cache.
+00:43:20.148: dumped 4 LIVE records to cache.
+00:48:20.242: dumped 4 LIVE records to cache.
+00:53:20.349: dumped 4 LIVE records to cache.
+00:58:20.450: dumped 4 LIVE records to cache.
+01:03:20.555: dumped 4 LIVE records to cache.
+01:08:20.661: dumped 4 LIVE records to cache.
+01:12:20.686: plane C06403 entering
+01:12:45.812: plane C06403, call-sign: WJA137, "YYC -> YVR" (Calgary -> Vancouver, 328.378 ms).
+01:13:20.761: dumped 5 LIVE records to cache.
+01:14:08.000: plane C06403 leaving. call-sign: WJA137, active for 2 min, alt: 3404 m, dist: 7.5/7.7 (EST) km
+01:18:20.861: dumped 5 LIVE records to cache.
+01:23:20.955: dumped 5 LIVE records to cache.
+01:28:21.066: dumped 5 LIVE records to cache.
+01:33:21.108: dumped 5 LIVE records to cache.
+01:38:21.272: dumped 5 LIVE records to cache.
+01:39:10.425: plane 2E934D entering
+01:40:09.400: plane 2E934D leaving. call-sign: ?, active for 59.2 s, alt: - m, dist: -/- (EST) km
+01:43:21.378: dumped 5 LIVE records to cache.
+01:48:21.465: dumped 5 LIVE records to cache.
+01:53:21.575: dumped 5 LIVE records to cache.
+01:58:21.680: dumped 5 LIVE records to cache.
+02:03:21.762: dumped 5 LIVE records to cache.
+02:08:21.861: dumped 5 LIVE records to cache.
+02:13:21.953: dumped 5 LIVE records to cache.
+02:18:22.046: dumped 5 LIVE records to cache.
+02:23:22.076: dumped 5 LIVE records to cache.
+02:28:22.178: dumped 5 LIVE records to cache.
+02:33:22.279: dumped 5 LIVE records to cache.
+02:38:22.365: dumped 5 LIVE records to cache.
+02:43:22.474: dumped 5 LIVE records to cache.
+02:48:22.618: dumped 5 LIVE records to cache.
+02:53:22.724: dumped 5 LIVE records to cache.
+02:58:22.811: dumped 5 LIVE records to cache.
+03:03:22.916: dumped 5 LIVE records to cache.
+03:08:23.016: dumped 5 LIVE records to cache.
+03:13:23.117: dumped 5 LIVE records to cache.
+03:18:23.221: dumped 5 LIVE records to cache.
+03:23:23.368: dumped 5 LIVE records to cache.
+03:28:23.464: dumped 5 LIVE records to cache.
+03:33:23.565: dumped 5 LIVE records to cache.
+03:38:23.676: dumped 5 LIVE records to cache.
+03:43:23.771: dumped 5 LIVE records to cache.
+03:48:23.814: dumped 5 LIVE records to cache.
+03:53:23.926: dumped 5 LIVE records to cache.
+03:58:24.021: dumped 5 LIVE records to cache.
+04:03:24.121: dumped 5 LIVE records to cache.
+04:08:24.223: dumped 5 LIVE records to cache.
+04:13:24.269: dumped 5 LIVE records to cache.
+04:18:24.365: dumped 5 LIVE records to cache.
+04:23:24.466: dumped 5 LIVE records to cache.
+04:28:24.578: dumped 5 LIVE records to cache.
+04:33:24.668: dumped 5 LIVE records to cache.
+04:38:24.771: dumped 5 LIVE records to cache.
+04:43:24.872: dumped 5 LIVE records to cache.
+04:48:25.038: dumped 5 LIVE records to cache.
+04:53:25.135: dumped 5 LIVE records to cache.
+04:58:25.179: dumped 5 LIVE records to cache.
+05:03:25.288: dumped 5 LIVE records to cache.
+05:08:25.385: dumped 5 LIVE records to cache.
+05:13:25.488: dumped 5 LIVE records to cache.
+05:18:25.588: dumped 5 LIVE records to cache.
+05:23:25.697: dumped 5 LIVE records to cache.
+05:28:25.791: dumped 5 LIVE records to cache.
+05:33:25.890: dumped 5 LIVE records to cache.
+05:38:26.006: dumped 5 LIVE records to cache.
+05:43:26.095: dumped 5 LIVE records to cache.
+05:48:26.198: dumped 5 LIVE records to cache.
+05:53:26.299: dumped 5 LIVE records to cache.
+05:58:26.412: dumped 5 LIVE records to cache.
+06:03:26.501: dumped 5 LIVE records to cache.
+06:08:26.606: dumped 5 LIVE records to cache.
+06:13:26.715: dumped 5 LIVE records to cache.
+06:18:26.807: dumped 5 LIVE records to cache.
+06:23:26.911: dumped 5 LIVE records to cache.
+06:28:27.023: dumped 5 LIVE records to cache.
+06:33:27.108: dumped 5 LIVE records to cache.
+06:38:27.204: dumped 5 LIVE records to cache.
+06:43:27.301: dumped 5 LIVE records to cache.
+06:48:27.392: dumped 5 LIVE records to cache.
+06:53:27.427: dumped 5 LIVE records to cache.
+06:58:27.530: dumped 5 LIVE records to cache.
+07:03:27.624: dumped 5 LIVE records to cache.
+07:08:27.718: dumped 5 LIVE records to cache.
+07:13:27.809: dumped 5 LIVE records to cache.
+07:18:27.841: dumped 5 LIVE records to cache.
+07:23:27.940: dumped 5 LIVE records to cache.
+07:28:28.039: dumped 5 LIVE records to cache.
+07:33:28.134: dumped 5 LIVE records to cache.
+07:38:28.241: dumped 5 LIVE records to cache.
+07:43:28.335: dumped 5 LIVE records to cache.
+07:48:28.440: dumped 5 LIVE records to cache.
+07:53:28.542: dumped 5 LIVE records to cache.
+07:58:28.642: dumped 5 LIVE records to cache.
+08:03:28.696: dumped 5 LIVE records to cache.
+08:08:28.851: dumped 5 LIVE records to cache.
+08:13:28.953: dumped 5 LIVE records to cache.
+08:18:29.058: dumped 5 LIVE records to cache.
+08:23:29.200: dumped 5 LIVE records to cache.
+08:28:29.246: dumped 5 LIVE records to cache.
+08:33:29.415: dumped 5 LIVE records to cache.
+08:38:29.515: dumped 5 LIVE records to cache.
+08:43:29.606: dumped 5 LIVE records to cache.
+08:44:58.910: plane C014B6 entering
+08:44:59.445: plane C014B6, call-sign: GLR673, "YYC -> YXS" (Calgary -> Prince George, 335.928 ms).
+08:46:05.536: plane C014B6 leaving. call-sign: GLR673, active for 1 min, alt: 3693 m, dist: -/- (EST) km
+08:48:29.706: dumped 6 LIVE records to cache.
+08:53:29.817: dumped 6 LIVE records to cache.
+08:58:29.924: dumped 6 LIVE records to cache.
+09:03:30.014: dumped 6 LIVE records to cache.
+09:08:30.124: dumped 6 LIVE records to cache.
+09:13:30.225: dumped 6 LIVE records to cache.
+09:17:05.686: plane C028CD entering
+09:18:18.851: plane C028CD leaving. call-sign: ?, active for 1 min, alt: 3297 m, dist: 1.1/1.2 (EST) km
+09:18:30.324: dumped 6 LIVE records to cache.
+09:23:30.426: dumped 6 LIVE records to cache.
+09:25:54.606: plane C0256E entering
+09:26:53.593: plane C0256E leaving. call-sign: ?, active for 59.4 s, alt: 3336 m, dist: 2.8/- (EST) km
+09:28:30.530: dumped 6 LIVE records to cache.
+09:33:19.166: plane C049E9 entering
+09:33:30.631: dumped 6 LIVE records to cache.
+09:34:42.996: plane C049E9 leaving. call-sign: ?, active for 1 min, alt: - m, dist: -/- (EST) km
+09:38:30.735: dumped 6 LIVE records to cache.
+09:43:30.839: dumped 6 LIVE records to cache.
+09:48:30.932: dumped 6 LIVE records to cache.
+09:53:31.042: dumped 6 LIVE records to cache.
+09:55:00.881: plane C07F32 entering
+09:55:03.052: plane C07F32, call-sign: WEN3483, "YYC -> YKA" (Calgary -> Kamloops, 358.896 ms).
+09:56:21.162: plane C07F32 leaving. call-sign: WEN3483, active for 1 min, alt: 3031 m, dist: 2.8/- (EST) km
+09:58:31.137: dumped 7 LIVE records to cache.
+10:03:31.236: dumped 7 LIVE records to cache.
+10:08:31.343: dumped 7 LIVE records to cache.
+10:13:31.443: dumped 7 LIVE records to cache.
+10:18:31.544: dumped 7 LIVE records to cache.
+10:23:31.642: dumped 7 LIVE records to cache.
+10:28:31.742: dumped 7 LIVE records to cache.
+10:33:31.852: dumped 7 LIVE records to cache.
+10:38:31.951: dumped 7 LIVE records to cache.
+10:43:32.056: dumped 7 LIVE records to cache.
+10:48:32.152: dumped 7 LIVE records to cache.
+10:53:32.250: dumped 7 LIVE records to cache.
+10:54:55.262: plane C0197E entering
+10:55:09.199: plane C0197E, call-sign: JZA65, "YYC -> YVR" (Calgary -> Vancouver, 332.249 ms).
+10:56:08.183: plane C0197E leaving. call-sign: JZA65, active for 1 min, alt: 3503 m, dist: 3.2/3.2 (EST) km
+10:58:32.356: dumped 8 LIVE records to cache.
+11:03:32.519: dumped 8 LIVE records to cache.
+11:08:32.659: dumped 8 LIVE records to cache.
+11:13:32.765: dumped 8 LIVE records to cache.
+11:18:32.859: dumped 8 LIVE records to cache.
+11:21:46.995: plane A674BA entering
+11:23:20.113: plane A674BA leaving. call-sign: ?, active for 2 min, alt: 3975 m, dist: 2.6/2.5 (EST) km
+11:23:32.943: dumped 8 LIVE records to cache.
+11:28:33.039: dumped 8 LIVE records to cache.
+11:33:33.137: dumped 8 LIVE records to cache.
+11:38:33.242: dumped 8 LIVE records to cache.
+11:41:56.947: plane C03BF5 entering
+11:41:57.765: plane C03BF5, call-sign: WJA115, "YYC -> YVR" (Calgary -> Vancouver, 337.891 ms).
+11:42:58.104: plane C03BF5 leaving. call-sign: WJA115, active for 1 min, alt: 3534 m, dist: 3.1/3.2 (EST) km
+11:43:33.331: dumped 9 LIVE records to cache.
+11:48:33.431: dumped 9 LIVE records to cache.
+11:53:33.526: dumped 9 LIVE records to cache.
+11:58:33.614: dumped 9 LIVE records to cache.
+12:03:33.706: dumped 9 LIVE records to cache.
+12:08:33.816: dumped 9 LIVE records to cache.
+12:10:52.528: plane C01CA9 entering
+12:10:53.075: plane C01CA9, call-sign: WEN3394, "YYF -> YYC" (Penticton -> Calgary, 310.728 ms).
+12:11:51.517: plane C01CA9 leaving. call-sign: WEN3394, active for 59.3 s, alt: - m, dist: -/- (EST) km
+12:13:33.917: dumped 10 LIVE records to cache.
+12:18:34.016: dumped 10 LIVE records to cache.
+12:22:55.075: plane C04CF4 entering
+12:23:34.122: dumped 10 LIVE records to cache.
+12:23:54.331: plane C04CF4 leaving. call-sign: ?, active for 1 min, alt: - m, dist: -/- (EST) km
+12:28:34.221: dumped 10 LIVE records to cache.
+12:33:34.320: dumped 10 LIVE records to cache.
+12:38:34.418: dumped 10 LIVE records to cache.
+12:43:34.533: dumped 10 LIVE records to cache.
+12:48:34.680: dumped 10 LIVE records to cache.
+12:53:34.783: dumped 10 LIVE records to cache.
+12:58:34.833: dumped 10 LIVE records to cache.
+13:03:34.932: dumped 10 LIVE records to cache.
+13:08:35.030: dumped 10 LIVE records to cache.
+13:13:35.140: dumped 10 LIVE records to cache.
+13:18:35.234: dumped 10 LIVE records to cache.
+13:23:35.337: dumped 10 LIVE records to cache.
+13:28:35.442: dumped 10 LIVE records to cache.
+13:33:35.535: dumped 10 LIVE records to cache.
+13:38:35.640: dumped 10 LIVE records to cache.
+13:43:35.748: dumped 10 LIVE records to cache.
+13:48:35.842: dumped 10 LIVE records to cache.
+13:53:35.955: dumped 10 LIVE records to cache.
+13:58:36.056: dumped 10 LIVE records to cache.
+14:03:36.146: dumped 10 LIVE records to cache.
+14:08:36.246: dumped 10 LIVE records to cache.
+14:13:36.293: dumped 10 LIVE records to cache.
+14:14:51.063: plane C01CA9 entering
+14:16:00.150: plane C01CA9 leaving. call-sign: WEN3394, active for 1 min, alt: 3206 m, dist: 3.0/3.2 (EST) km
+14:18:36.348: dumped 10 LIVE records to cache.
+14:23:36.455: dumped 10 LIVE records to cache.
+14:28:36.544: dumped 10 LIVE records to cache.
+14:33:36.644: dumped 10 LIVE records to cache.
+14:38:36.756: dumped 10 LIVE records to cache.
+14:43:36.855: dumped 10 LIVE records to cache.
+14:48:36.951: dumped 10 LIVE records to cache.
+14:53:37.052: dumped 10 LIVE records to cache.
+14:58:37.161: dumped 10 LIVE records to cache.
+15:03:37.263: dumped 10 LIVE records to cache.
+15:08:37.362: dumped 10 LIVE records to cache.
+15:13:37.467: dumped 10 LIVE records to cache.
+15:15:40.300: plane C03BF5 entering
+15:17:12.047: plane C03BF5 leaving. call-sign: WJA115, active for 2 min, alt: 2620 m, dist: 3.3/- (EST) km
+15:18:37.571: dumped 10 LIVE records to cache.
+15:23:37.673: dumped 10 LIVE records to cache.
+15:28:37.764: dumped 10 LIVE records to cache.
+15:33:37.880: dumped 10 LIVE records to cache.
+15:37:00.226: plane C01D2D entering
+15:38:16.401: plane C01D2D leaving. call-sign: ?, active for 1 min, alt: 2574 m, dist: 1.8/1.8 (EST) km
+15:38:37.963: dumped 10 LIVE records to cache.
+15:43:38.070: dumped 10 LIVE records to cache.
+15:48:38.157: dumped 10 LIVE records to cache.
+15:53:38.251: dumped 10 LIVE records to cache.
+15:58:38.353: dumped 10 LIVE records to cache.
+16:03:38.447: dumped 10 LIVE records to cache.
+16:05:01.720: plane C01353 entering
+16:05:18.114: plane C01353, call-sign: SUT5202, "YXT -> YLW" (Terrace -> Kelowna, 386.004 ms).
+16:06:20.374: plane C01353 leaving. call-sign: SUT5202, active for 1 min, alt: 2582 m, dist: 1.5/1.1 (EST) km
+16:08:38.541: dumped 11 LIVE records to cache.
+16:12:51.944: plane C05EC7 entering
+16:13:38.639: dumped 11 LIVE records to cache.
+16:14:00.745: plane C05EC7 leaving. call-sign: ?, active for 1 min, alt: 2643 m, dist: 1.8/- (EST) km
+16:18:38.731: dumped 11 LIVE records to cache.
+16:23:38.833: dumped 11 LIVE records to cache.
+16:28:38.926: dumped 11 LIVE records to cache.
+16:33:39.020: dumped 11 LIVE records to cache.
+16:33:58.944: plane C07FBB entering
+16:35:28.244: plane C07FBB leaving. call-sign: ?, active for 2 min, alt: 2582 m, dist: 1.4/- (EST) km
+16:38:39.118: dumped 11 LIVE records to cache.
+16:43:39.216: dumped 11 LIVE records to cache.
+16:48:39.254: dumped 11 LIVE records to cache.
+16:53:39.301: dumped 11 LIVE records to cache.
+16:54:06.350: plane C05C59 entering
+16:55:12.676: plane C05C59 leaving. call-sign: ?, active for 1 min, alt: 2566 m, dist: 2.2/1.7 (EST) km
+16:58:39.350: dumped 11 LIVE records to cache.
+17:03:39.411: dumped 11 LIVE records to cache.
+17:08:39.501: dumped 11 LIVE records to cache.
+17:13:39.604: dumped 11 LIVE records to cache.
+17:18:39.714: dumped 11 LIVE records to cache.
+17:23:39.805: dumped 11 LIVE records to cache.
+17:24:47.803: plane C00BF7 entering
+17:25:18.652: plane C00BF7, call-sign: WEN3486, "YKA -> YYC" (Kamloops -> Calgary, 310.772 ms).
+17:26:22.829: plane C00BF7 leaving. call-sign: WEN3486, active for 2 min, alt: 2650 m, dist: 1.5/- (EST) km
+17:28:25.164: plane A9D20F entering
+17:28:39.905: dumped 12 LIVE records to cache.
+17:29:29.065: plane A9D20F leaving. call-sign: ?, active for 1 min, alt: 2528 m, dist: 2.2/- (EST) km
+17:32:02.251: plane C080A3 entering
+17:33:23.361: plane C080A3 leaving. call-sign: ?, active for 1 min, alt: 2551 m, dist: 2.2/1.6 (EST) km
+17:33:40.020: dumped 12 LIVE records to cache.
+17:38:40.105: dumped 12 LIVE records to cache.
+17:39:36.093: plane C01CA9 entering
+17:40:04.756: plane C01CA9, call-sign: WEN3272, "YXX -> YYC" (Abbotsford -> Calgary, 287.607 ms).
+17:41:19.307: plane C01CA9 leaving. call-sign: WEN3272, active for 2 min, alt: 2604 m, dist: 2.2/1.0 (EST) km
+17:43:40.206: dumped 13 LIVE records to cache.
+17:48:40.317: dumped 13 LIVE records to cache.
+17:53:40.411: dumped 13 LIVE records to cache.
+17:57:00.855: plane C0669E entering
+17:58:35.060: plane C0669E leaving. call-sign: ?, active for 2 min, alt: 2559 m, dist: 1.6/1.2 (EST) km
+17:58:40.511: dumped 13 LIVE records to cache.
+18:03:40.628: dumped 13 LIVE records to cache.
+18:08:40.719: dumped 13 LIVE records to cache.
+18:13:40.831: dumped 13 LIVE records to cache.
+18:14:28.337: plane C05099 entering
+18:14:34.337: plane C05099, call-sign: WEN3598, "YXS -> YYC" (Prince George -> Calgary, 376.529 ms).
+18:15:56.260: plane C05099 leaving. call-sign: WEN3598, active for 1 min, alt: 2353 m, dist: 3.6/3.4 (EST) km
+18:17:17.099: plane C013DC entering
+18:18:33.829: plane C013DC leaving. call-sign: ?, active for 2 min, alt: 2612 m, dist: 3.0/2.9 (EST) km
+18:18:40.930: dumped 14 LIVE records to cache.
+18:23:41.022: dumped 14 LIVE records to cache.
+18:28:41.067: dumped 14 LIVE records to cache.
+18:33:41.173: dumped 14 LIVE records to cache.
+18:38:41.273: dumped 14 LIVE records to cache.
+18:39:11.854: plane C013DE entering
+18:40:16.026: plane C013DE leaving. call-sign: ?, active for 1 min, alt: 2201 m, dist: 1.7/- (EST) km
+18:43:41.371: dumped 14 LIVE records to cache.
+18:48:41.487: dumped 14 LIVE records to cache.
+18:53:41.582: dumped 14 LIVE records to cache.
+18:58:41.689: dumped 14 LIVE records to cache.
+19:03:41.775: dumped 14 LIVE records to cache.
+19:08:41.893: dumped 14 LIVE records to cache.
+19:13:41.983: dumped 14 LIVE records to cache.
+19:18:42.088: dumped 14 LIVE records to cache.
+19:23:42.237: dumped 14 LIVE records to cache.
+19:28:42.337: dumped 14 LIVE records to cache.
+19:33:42.399: dumped 14 LIVE records to cache.
+19:38:42.490: dumped 14 LIVE records to cache.
+19:43:42.597: dumped 14 LIVE records to cache.
+19:48:42.699: dumped 14 LIVE records to cache.
+19:53:42.798: dumped 14 LIVE records to cache.
+19:58:42.892: dumped 14 LIVE records to cache.
+20:03:43.001: dumped 14 LIVE records to cache.
+20:05:03.002: plane AADD32 entering
+20:06:01.989: plane AADD32 leaving. call-sign: ?, active for 59.1 s, alt: - m, dist: -/- (EST) km
+20:08:43.110: dumped 14 LIVE records to cache.
+20:12:37.117: plane C055F5 entering
+20:13:43.198: dumped 14 LIVE records to cache.
+20:13:53.306: plane C055F5 leaving. call-sign: ?, active for 1 min, alt: 2437 m, dist: 1.8/1.9 (EST) km
+20:18:43.285: dumped 14 LIVE records to cache.
+20:23:43.388: dumped 14 LIVE records to cache.
+20:28:43.481: dumped 14 LIVE records to cache.
+20:33:43.686: dumped 14 LIVE records to cache.
+20:38:43.782: dumped 14 LIVE records to cache.
+20:43:43.878: dumped 14 LIVE records to cache.
+20:48:43.926: dumped 14 LIVE records to cache.
+20:53:44.019: dumped 14 LIVE records to cache.
+20:53:48.661: plane C00BF1 entering
+20:54:05.324: plane C00BF1, call-sign: WEN3313, "YEG -> YYC" (Edmonton -> Calgary, 406.157 ms).
+20:55:19.870: plane C00BF1 leaving. call-sign: WEN3313, active for 2 min, alt: 2254 m, dist: 3.4/3.6 (EST) km
+20:58:44.121: dumped 15 LIVE records to cache.
+21:03:44.203: dumped 15 LIVE records to cache.
+21:08:44.312: dumped 15 LIVE records to cache.
+21:08:51.946: plane C05EFE entering
+21:09:06.151: plane C05EFE, call-sign: JZA408, "YQU -> YYC" (Grande Prairie -> Calgary, 354.404 ms).
+21:10:13.607: plane C05EFE leaving. call-sign: JZA408, active for 1 min, alt: 2429 m, dist: 1.8/1.7 (EST) km
+21:13:44.412: dumped 16 LIVE records to cache.
+21:18:44.512: dumped 16 LIVE records to cache.
+21:23:44.611: dumped 16 LIVE records to cache.
+21:27:27.650: plane C00BEC entering
+21:27:28.746: plane C00BEC, call-sign: WEN3726, "YXJ -> YYC" (Fort St.John -> Calgary, 196.438 ms).
+21:28:44.661: dumped 17 LIVE records to cache.
+21:28:50.392: plane C00BEC leaving. call-sign: WEN3726, active for 1 min, alt: 2422 m, dist: 1.7/1.6 (EST) km
+21:33:44.760: dumped 17 LIVE records to cache.
+21:38:44.867: dumped 17 LIVE records to cache.
+21:43:44.957: dumped 17 LIVE records to cache.
+21:48:45.062: dumped 17 LIVE records to cache.
+21:53:45.160: dumped 17 LIVE records to cache.
+21:58:45.271: dumped 17 LIVE records to cache.
+22:03:45.371: dumped 17 LIVE records to cache.
+22:06:52.423: plane C004EA entering
+22:08:26.089: plane C004EA leaving. call-sign: ?, active for 2 min, alt: 2498 m, dist: 3.7/3.1 (EST) km
+22:08:45.473: dumped 17 LIVE records to cache.
+22:13:45.568: dumped 17 LIVE records to cache.
+22:18:10.769: plane C050A0 entering
+22:18:28.791: plane C050A0, call-sign: WEN3616, "YQU -> YYC" (Grande Prairie -> Calgary, 575.208 ms).
+22:18:45.729: dumped 18 LIVE records to cache.
+22:19:31.602: plane C050A0 leaving. call-sign: WEN3616, active for 1 min, alt: 2422 m, dist: 1.7/1.9 (EST) km
+22:23:45.827: dumped 18 LIVE records to cache.
+22:28:45.927: dumped 18 LIVE records to cache.
+22:33:46.023: dumped 18 LIVE records to cache.
+22:38:46.133: dumped 18 LIVE records to cache.
+22:43:46.231: dumped 18 LIVE records to cache.
+22:48:46.338: dumped 18 LIVE records to cache.
+22:53:46.436: dumped 18 LIVE records to cache.
+22:58:46.545: dumped 18 LIVE records to cache.
+23:03:46.640: dumped 18 LIVE records to cache.
+23:08:46.740: dumped 18 LIVE records to cache.
+23:13:46.843: dumped 18 LIVE records to cache.
+23:18:46.946: dumped 18 LIVE records to cache.
+23:23:46.983: dumped 18 LIVE records to cache.
+23:28:47.088: dumped 18 LIVE records to cache.
+23:33:47.189: dumped 18 LIVE records to cache.
+23:38:47.288: dumped 18 LIVE records to cache.
+23:43:47.403: dumped 18 LIVE records to cache.
+23:47:53.979: plane C01A05 entering
+23:47:54.514: plane C01A05, call-sign: WEN3487, "YYC -> YKA" (Calgary -> Kamloops, 311.570 ms).
+23:48:47.500: dumped 18 LIVE records to cache.
+23:49:33.101: plane C01A05 leaving. call-sign: WEN3487, active for 2 min, alt: 3625 m, dist: 4.1/4.1 (EST) km
+23:53:47.593: dumped 18 LIVE records to cache.
+23:58:33.207: plane C01CA9 entering
+23:58:34.815: plane C01CA9, call-sign: WEN3739, "YYC -> YCD" (Calgary -> Nanaimo, 389.754 ms).
+23:58:47.636: dumped 19 LIVE records to cache.
+23:59:46.360: plane C01CA9 leaving. call-sign: WEN3739, active for 1 min, alt: 3046 m, dist: 2.3/2.3 (EST) km
+2026/11/27:
+00:03:47.751: dumped 19 LIVE records to cache.
+00:08:47.855: dumped 19 LIVE records to cache.
+00:13:47.947: dumped 19 LIVE records to cache.
+00:18:48.100: dumped 19 LIVE records to cache.
+00:23:48.206: dumped 19 LIVE records to cache.
+00:27:27.758: plane C04AD4 entering
+00:27:34.575: plane C04AD4, call-sign: CGCIT, ? -> ? (HTTP 404, 144.776 msec).
+00:28:41.204: plane C04AD4 leaving. call-sign: CGCIT, active for 1 min, alt: 1706 m, dist: 1.9/1.9 (EST) km
+00:28:48.303: dumped 19 LIVE records to cache.
+00:33:48.416: dumped 19 LIVE records to cache.
+00:38:48.509: dumped 19 LIVE records to cache.
+00:43:48.554: dumped 19 LIVE records to cache.
+00:48:48.647: dumped 19 LIVE records to cache.
+00:53:48.745: dumped 19 LIVE records to cache.
+00:58:48.781: dumped 19 LIVE records to cache.
+01:03:48.877: dumped 19 LIVE records to cache.
+01:08:48.976: dumped 19 LIVE records to cache.
+01:13:49.131: dumped 19 LIVE records to cache.
+01:18:49.232: dumped 19 LIVE records to cache.
+01:23:49.316: dumped 19 LIVE records to cache.
+01:28:49.354: dumped 19 LIVE records to cache.
+01:33:49.465: dumped 19 LIVE records to cache.
+01:38:49.493: dumped 19 LIVE records to cache.
+01:43:49.593: dumped 19 LIVE records to cache.
+01:48:49.704: dumped 19 LIVE records to cache.
+01:53:49.856: dumped 19 LIVE records to cache.
+01:58:49.948: dumped 19 LIVE records to cache.
+02:03:50.060: dumped 19 LIVE records to cache.
+02:08:50.148: dumped 19 LIVE records to cache.
+02:13:50.261: dumped 19 LIVE records to cache.
+02:18:50.362: dumped 19 LIVE records to cache.
+02:23:50.460: dumped 19 LIVE records to cache.
+02:28:50.557: dumped 19 LIVE records to cache.
+02:33:50.669: dumped 19 LIVE records to cache.
+02:38:50.716: dumped 19 LIVE records to cache.
+02:39:42.054: plane C9BF05 entering
+02:40:41.035: plane C9BF05 leaving. call-sign: ?, active for 59.2 s, alt: 6207 m, dist: -/- (EST) km
+02:43:50.805: dumped 19 LIVE records to cache.
+02:48:50.920: dumped 19 LIVE records to cache.
+02:53:51.012: dumped 19 LIVE records to cache.
+02:58:51.164: dumped 19 LIVE records to cache.
+03:03:51.217: dumped 19 LIVE records to cache.
+03:08:51.268: dumped 19 LIVE records to cache.
+03:13:51.470: dumped 19 LIVE records to cache.
+03:18:51.515: dumped 19 LIVE records to cache.
+03:23:51.566: dumped 19 LIVE records to cache.
+03:28:51.673: dumped 19 LIVE records to cache.
+03:33:51.767: dumped 19 LIVE records to cache.
+03:38:51.873: dumped 19 LIVE records to cache.
+03:43:51.974: dumped 19 LIVE records to cache.
+03:48:52.022: dumped 19 LIVE records to cache.
+03:53:52.123: dumped 19 LIVE records to cache.
+03:58:52.217: dumped 19 LIVE records to cache.
+04:03:52.331: dumped 19 LIVE records to cache.
+04:08:52.434: dumped 19 LIVE records to cache.
+04:13:52.528: dumped 19 LIVE records to cache.
+04:18:52.627: dumped 19 LIVE records to cache.
+04:23:52.728: dumped 19 LIVE records to cache.
+04:28:52.826: dumped 19 LIVE records to cache.
+04:33:52.933: dumped 19 LIVE records to cache.
+04:38:15.359: helicopter C01E69 entering
+04:38:53.038: dumped 19 LIVE records to cache.
+04:39:16.514: helicopter C01E69 leaving. call-sign: STAR01, active for 1 min, alt: 1721 m, dist: 1.1/1.1 (EST) km
+04:43:53.130: dumped 19 LIVE records to cache.
+04:48:53.234: dumped 19 LIVE records to cache.
+04:53:53.344: dumped 19 LIVE records to cache.
+04:58:53.440: dumped 19 LIVE records to cache.
+05:03:53.535: dumped 19 LIVE records to cache.
+05:08:53.647: dumped 19 LIVE records to cache.
+05:13:53.738: dumped 19 LIVE records to cache.
+05:18:53.849: dumped 19 LIVE records to cache.
+05:23:53.930: dumped 19 LIVE records to cache.
+05:28:53.978: dumped 19 LIVE records to cache.
+05:33:54.072: dumped 19 LIVE records to cache.
+05:38:54.170: dumped 19 LIVE records to cache.
+05:43:54.266: dumped 19 LIVE records to cache.
+05:48:54.369: dumped 19 LIVE records to cache.
+05:53:54.454: dumped 19 LIVE records to cache.
+05:58:54.549: dumped 19 LIVE records to cache.
+06:03:54.710: dumped 19 LIVE records to cache.
+06:08:54.808: dumped 19 LIVE records to cache.
+06:13:54.898: dumped 19 LIVE records to cache.
+06:18:55.004: dumped 19 LIVE records to cache.
+06:23:55.042: dumped 19 LIVE records to cache.
+06:28:55.149: dumped 19 LIVE records to cache.
+06:33:55.249: dumped 19 LIVE records to cache.
+06:38:55.343: dumped 19 LIVE records to cache.
+06:43:55.447: dumped 19 LIVE records to cache.
+06:47:01.959: plane C0404E entering
+06:47:14.795: plane C0404E, call-sign: WJA143, "YEG -> YYC" (Edmonton -> Calgary, 535.182 ms).
+06:48:17.000: plane C0404E leaving. call-sign: WJA143, active for 1 min, alt: 2361 m, dist: 1.7/1.8 (EST) km
+06:48:55.494: dumped 20 LIVE records to cache.
+06:53:55.595: dumped 20 LIVE records to cache.
+06:58:55.693: dumped 20 LIVE records to cache.
+07:03:55.744: dumped 20 LIVE records to cache.
+07:08:55.897: dumped 20 LIVE records to cache.
+07:12:36.272: plane C07F2E entering
+07:12:47.195: plane C07F2E, call-sign: WEN3604, "YQU -> YYC" (Grande Prairie -> Calgary, 300.099 ms).
+07:13:54.640: plane C07F2E leaving. call-sign: WEN3604, active for 1 min, alt: 2399 m, dist: 2.0/- (EST) km
+07:13:56.009: dumped 21 LIVE records to cache.
+07:18:56.098: dumped 21 LIVE records to cache.
+07:23:56.214: dumped 21 LIVE records to cache.
+07:28:56.300: dumped 21 LIVE records to cache.
+07:33:56.404: dumped 21 LIVE records to cache.
+07:38:56.505: dumped 21 LIVE records to cache.
+07:43:56.614: dumped 21 LIVE records to cache.
+07:45:30.557: plane C043CB entering
+07:46:50.061: plane C043CB leaving. call-sign: ?, active for 1 min, alt: 2414 m, dist: 2.7/- (EST) km
+07:48:56.776: dumped 21 LIVE records to cache.
+07:53:56.876: dumped 21 LIVE records to cache.
+07:58:56.969: dumped 21 LIVE records to cache.
+08:03:57.071: dumped 21 LIVE records to cache.
+08:08:57.174: dumped 21 LIVE records to cache.
+08:13:57.272: dumped 21 LIVE records to cache.
+08:18:57.382: dumped 21 LIVE records to cache.
+08:19:57.719: plane C07BBE entering
+08:21:19.377: plane C07BBE leaving. call-sign: ?, active for 1 min, alt: 2361 m, dist: 1.6/1.7 (EST) km
+08:23:57.470: dumped 21 LIVE records to cache.
+08:25:50.796: plane C021F6 entering
+08:25:58.450: plane C021F6, call-sign: WJA147, "YEG -> YYC" (Edmonton -> Calgary, 541.921 ms).
+08:27:17.916: plane C021F6 leaving. call-sign: WJA147, active for 1 min, alt: 2307 m, dist: 2.2/1.6 (EST) km
+08:28:57.584: dumped 22 LIVE records to cache.
+08:33:57.686: dumped 22 LIVE records to cache.
+08:38:57.776: dumped 22 LIVE records to cache.
+08:41:07.486: plane C005B3 entering
+08:42:06.466: plane C005B3 leaving. call-sign: ?, active for 1 min, alt: 2262 m, dist: 3.3/- (EST) km
+08:43:57.885: dumped 22 LIVE records to cache.
+08:48:57.983: dumped 22 LIVE records to cache.
+08:53:58.089: dumped 22 LIVE records to cache.
+08:58:58.182: dumped 22 LIVE records to cache.
+09:03:58.282: dumped 22 LIVE records to cache.
+09:08:58.396: dumped 22 LIVE records to cache.
+09:13:58.483: dumped 22 LIVE records to cache.
+09:18:58.588: dumped 22 LIVE records to cache.
+09:23:58.697: dumped 22 LIVE records to cache.
+09:28:58.796: dumped 22 LIVE records to cache.
+09:32:20.590: plane C05186 entering
+09:32:28.510: plane C05186, call-sign: WEN3594, "YXS -> YYC" (Prince George -> Calgary, 295.128 ms).
+09:33:41.150: plane C05186 leaving. call-sign: WEN3594, active for 1 min, alt: 2315 m, dist: 3.3/3.5 (EST) km
+09:33:58.903: dumped 23 LIVE records to cache.
+09:38:58.992: dumped 23 LIVE records to cache.
+09:43:59.093: dumped 23 LIVE records to cache.
+09:48:59.195: dumped 23 LIVE records to cache.
+09:50:14.843: plane C03BEA entering
+09:51:19.219: plane C03BEA leaving. call-sign: ?, active for 1 min, alt: 2452 m, dist: 3.2/- (EST) km
+09:53:59.237: dumped 23 LIVE records to cache.
+09:58:59.287: dumped 23 LIVE records to cache.
+10:03:59.378: dumped 23 LIVE records to cache.
+10:08:59.421: dumped 23 LIVE records to cache.
+10:13:59.521: dumped 23 LIVE records to cache.
+10:18:59.609: dumped 23 LIVE records to cache.
+10:23:59.718: dumped 23 LIVE records to cache.
+10:28:59.800: dumped 23 LIVE records to cache.
+10:33:59.904: dumped 23 LIVE records to cache.
+10:39:00.004: dumped 23 LIVE records to cache.
+10:44:00.088: dumped 23 LIVE records to cache.
+10:49:00.189: dumped 23 LIVE records to cache.
+10:54:00.292: dumped 23 LIVE records to cache.
+10:59:00.398: dumped 23 LIVE records to cache.
+11:04:00.549: dumped 23 LIVE records to cache.
+11:09:00.658: dumped 23 LIVE records to cache.
+11:14:00.706: dumped 23 LIVE records to cache.
+11:19:00.796: dumped 23 LIVE records to cache.
+11:24:01.014: dumped 23 LIVE records to cache.
+11:29:01.109: dumped 23 LIVE records to cache.
+11:34:01.206: dumped 23 LIVE records to cache.
+11:39:01.319: dumped 23 LIVE records to cache.
+11:41:24.126: plane C01EC6 entering
+11:42:28.021: plane C01EC6 leaving. call-sign: ?, active for 1 min, alt: 3975 m, dist: 3.0/2.9 (EST) km
+11:44:01.473: dumped 23 LIVE records to cache.
+11:49:01.513: dumped 23 LIVE records to cache.
+11:54:01.624: dumped 23 LIVE records to cache.
+11:59:01.716: dumped 23 LIVE records to cache.
+12:04:01.882: dumped 23 LIVE records to cache.
+12:09:01.983: dumped 23 LIVE records to cache.
+12:10:05.598: plane C07F38 entering
+12:10:21.442: plane C07F38, call-sign: WEN3394, "YYF -> YYC" (Penticton -> Calgary, 310.728 ms).
+12:11:34.891: plane C07F38 leaving. call-sign: WEN3394, active for 1 min, alt: 2627 m, dist: 1.6/1.2 (EST) km
+12:14:02.076: dumped 23 LIVE records to cache.
+12:19:02.130: dumped 23 LIVE records to cache.
+12:24:02.218: dumped 23 LIVE records to cache.
+12:29:02.327: dumped 23 LIVE records to cache.
+12:30:44.185: plane C08095 entering
+12:32:08.279: plane C08095 leaving. call-sign: ?, active for 2 min, alt: 2475 m, dist: 1.6/- (EST) km
+12:34:02.431: dumped 23 LIVE records to cache.
+12:39:02.523: dumped 23 LIVE records to cache.
+12:44:02.623: dumped 23 LIVE records to cache.
+12:47:12.683: plane C03F02 entering
+12:48:41.709: plane C03F02 leaving. call-sign: ?, active for 1 min, alt: 2711 m, dist: 1.7/1.7 (EST) km
+12:49:02.725: dumped 23 LIVE records to cache.
+12:54:02.830: dumped 23 LIVE records to cache.
+12:59:02.881: dumped 23 LIVE records to cache.
+13:00:49.925: plane C066F4 entering
+13:01:11.222: plane C066F4, call-sign: ACA202, "YVR -> YYC" (Vancouver -> Calgary, 337.974 ms).
+13:02:10.746: plane C066F4 leaving. call-sign: ACA202, active for 1 min, alt: 2589 m, dist: 2.0/1.3 (EST) km
+13:04:02.991: dumped 24 LIVE records to cache.
+13:07:46.568: plane C0737C entering
+13:07:56.666: plane C0737C, call-sign: WJA108, "YVR -> YYC" (Vancouver -> Calgary, 304.871 ms).
+13:08:55.389: plane C0737C leaving. call-sign: WJA108, active for 1 min, alt: 2521 m, dist: 1.6/1.7 (EST) km
+13:09:03.031: dumped 25 LIVE records to cache.
+13:11:36.222: plane A4455E entering
+13:11:46.046: plane A4455E, call-sign: UAL2626, "SFO -> YYC" (San Francisco -> Calgary, 278.080 ms).
+13:13:04.961: plane A4455E leaving. call-sign: UAL2626, active for 2 min, alt: 2528 m, dist: 2.5/2.5 (EST) km
+13:14:03.133: dumped 26 LIVE records to cache.
+13:15:01.778: plane C07BC7 entering
+13:16:00.765: plane C07BC7 leaving. call-sign: ?, active for 1 min, alt: 2544 m, dist: -/- (EST) km
+13:16:31.885: plane C07F32 entering
+13:16:59.200: plane C07F32, call-sign: WEN3734, "YCD -> YYC" (Nanaimo -> Calgary, 251.801 ms).
+13:18:00.373: plane C07F32 leaving. call-sign: WEN3734, active for 1 min, alt: 2635 m, dist: 1.4/- (EST) km
+13:19:03.174: dumped 27 LIVE records to cache.
+13:24:03.280: dumped 27 LIVE records to cache.
+13:29:03.379: dumped 27 LIVE records to cache.
+13:34:03.487: dumped 27 LIVE records to cache.
+13:39:03.632: dumped 27 LIVE records to cache.
+13:44:03.742: dumped 27 LIVE records to cache.
+13:49:03.839: dumped 27 LIVE records to cache.
+13:51:23.646: plane C080CD entering
+13:51:36.203: plane C080CD, call-sign: WEN3678, ? -> ? (HTTP 404, 249.584 msec).
+13:52:57.311: plane C080CD leaving. call-sign: WEN3678, active for 2 min, alt: 2582 m, dist: 2.4/1.0 (EST) km
+13:54:03.937: dumped 27 LIVE records to cache.
+13:59:04.036: dumped 27 LIVE records to cache.
+14:04:04.190: dumped 27 LIVE records to cache.
+14:09:04.303: dumped 27 LIVE records to cache.
+14:13:42.827: plane C021A4 entering
+14:13:44.464: plane C021A4, call-sign: CFMTF, ? -> ? (HTTP 404, 187.301 msec).
+14:14:04.406: dumped 27 LIVE records to cache.
+14:15:17.027: plane C021A4 leaving. call-sign: CFMTF, active for 2 min, alt: 1721 m, dist: 0.4/0.2 (EST) km
+14:19:04.493: dumped 27 LIVE records to cache.
+14:24:04.592: dumped 27 LIVE records to cache.
+14:29:04.685: dumped 27 LIVE records to cache.
+14:34:04.784: dumped 27 LIVE records to cache.
+14:39:04.889: dumped 27 LIVE records to cache.
+14:42:27.718: plane AA6ED1 entering
+14:43:36.527: plane AA6ED1 leaving. call-sign: ?, active for 1 min, alt: 3678 m, dist: 3.3/- (EST) km
+14:44:04.932: dumped 27 LIVE records to cache.
+14:49:05.184: dumped 27 LIVE records to cache.
+14:54:05.285: dumped 27 LIVE records to cache.
+14:55:43.648: plane C02F21 entering
+14:57:14.841: plane C02F21 leaving. call-sign: ?, active for 2 min, alt: 2627 m, dist: 1.4/- (EST) km
+14:59:05.433: dumped 27 LIVE records to cache.
+15:04:05.535: dumped 27 LIVE records to cache.
+15:09:05.631: dumped 27 LIVE records to cache.
+15:14:05.671: dumped 27 LIVE records to cache.
+15:19:05.770: dumped 27 LIVE records to cache.
+15:24:05.874: dumped 27 LIVE records to cache.
+15:29:05.972: dumped 27 LIVE records to cache.
+15:34:06.073: dumped 27 LIVE records to cache.
+15:39:06.179: dumped 27 LIVE records to cache.
+15:39:08.610: plane C00BEC entering
+15:39:29.657: plane C00BEC, call-sign: WEN3690, "YLW -> YYC" (Kelowna -> Calgary, 874.508 ms).
+15:40:40.104: plane C00BEC leaving. call-sign: WEN3690, active for 2 min, alt: 2620 m, dist: 1.8/- (EST) km
+15:44:06.212: dumped 28 LIVE records to cache.
+15:49:06.310: dumped 28 LIVE records to cache.
+15:54:06.422: dumped 28 LIVE records to cache.
+15:59:06.528: dumped 28 LIVE records to cache.
+16:04:06.670: dumped 28 LIVE records to cache.
+16:07:35.035: plane C00E6C entering
+16:07:57.146: plane C00E6C, call-sign: FLE500, "YXX -> YYC" (Abbotsford -> Calgary, 433.928 ms).
+16:09:06.779: dumped 29 LIVE records to cache.
+16:09:13.600: plane C00E6C leaving. call-sign: FLE500, active for 2 min, alt: 2521 m, dist: 1.6/- (EST) km
+16:14:06.881: dumped 29 LIVE records to cache.
+16:19:06.976: dumped 29 LIVE records to cache.
+16:24:07.084: dumped 29 LIVE records to cache.
+16:29:07.192: dumped 29 LIVE records to cache.
+16:31:19.888: plane C080AC entering
+16:32:20.508: plane C080AC leaving. call-sign: ?, active for 2 min, alt: 2528 m, dist: 1.5/1.6 (EST) km
+16:34:07.278: dumped 29 LIVE records to cache.
+16:38:31.607: plane C012A7 entering
+16:38:37.623: plane C012A7, call-sign: ACA214, "YVR -> YYC" (Vancouver -> Calgary, 350.037 ms).
+16:39:07.384: dumped 30 LIVE records to cache.
+16:39:46.428: plane C012A7 leaving. call-sign: ACA214, active for 1 min, alt: 2589 m, dist: 2.0/2.2 (EST) km
+16:44:07.484: dumped 30 LIVE records to cache.
+16:49:07.595: dumped 30 LIVE records to cache.
+16:54:07.747: dumped 30 LIVE records to cache.
+16:59:07.795: dumped 30 LIVE records to cache.
+17:04:07.889: dumped 30 LIVE records to cache.
+17:04:31.915: plane C03488 entering
+17:05:46.189: plane C03488 leaving. call-sign: ?, active for 1 min, alt: 2505 m, dist: 2.2/1.6 (EST) km
+17:07:22.374: plane C03A97 entering
+17:07:49.129: plane C03A97, call-sign: WEN3486, "YKA -> YYC" (Kamloops -> Calgary, 310.772 ms).
+17:08:57.130: plane C03A97 leaving. call-sign: WEN3486, active for 2 min, alt: 2559 m, dist: 2.4/2.4 (EST) km
+17:09:08.052: dumped 30 LIVE records to cache.
+17:14:08.143: dumped 30 LIVE records to cache.
+17:16:39.380: plane C01530 entering
+17:16:39.914: plane C01530, call-sign: SDE560, ? -> ? (HTTP 404, 299.701 msec).
+17:17:47.102: plane C01530 leaving. call-sign: SDE560, active for 1 min, alt: 2475 m, dist: 1.4/- (EST) km
+17:19:08.201: dumped 30 LIVE records to cache.
+17:19:19.390: plane C0256E entering
+17:19:40.687: plane C0256E, call-sign: WEN3682, ? -> ? (HTTP 404, 212.923 msec).
+17:20:50.320: plane C0256E leaving. call-sign: WEN3682, active for 2 min, alt: 2574 m, dist: 1.8/2.0 (EST) km
+17:22:23.161: plane C052D7 entering
+17:23:57.388: plane C052D7 leaving. call-sign: ?, active for 2 min, alt: 2315 m, dist: 1.6/1.7 (EST) km
+17:24:08.296: dumped 30 LIVE records to cache.
+17:27:28.184: plane C02028 entering
+17:28:38.901: plane C02028 leaving. call-sign: ?, active for 1 min, alt: 2521 m, dist: 2.2/2.3 (EST) km
+17:29:08.393: dumped 30 LIVE records to cache.
+17:34:08.505: dumped 30 LIVE records to cache.
+17:39:08.595: dumped 30 LIVE records to cache.
+17:44:08.750: dumped 30 LIVE records to cache.
+17:49:08.853: dumped 30 LIVE records to cache.
+17:54:08.965: dumped 30 LIVE records to cache.
+17:59:09.065: dumped 30 LIVE records to cache.
+18:04:09.319: dumped 30 LIVE records to cache.
+18:04:12.329: plane C07F38 entering
+18:04:16.148: plane C07F38, call-sign: WEN3272, "YXX -> YYC" (Abbotsford -> Calgary, 287.607 ms).
+18:05:43.271: plane C07F38 leaving. call-sign: WEN3272, active for 2 min, alt: 2559 m, dist: 1.9/2.0 (EST) km
+18:09:09.435: dumped 30 LIVE records to cache.
+18:14:09.520: dumped 30 LIVE records to cache.
+18:14:15.254: plane C080CD entering
+18:14:37.935: plane C080CD, call-sign: WEN3684, ? -> ? (HTTP 404, 304.552 msec).
+18:15:49.746: plane C080CD leaving. call-sign: WEN3684, active for 2 min, alt: 2597 m, dist: 2.2/2.4 (EST) km
+18:19:09.628: dumped 30 LIVE records to cache.
+18:22:38.476: plane C0025A entering
+18:23:56.301: plane C0025A leaving. call-sign: ?, active for 1 min, alt: 2665 m, dist: 1.6/- (EST) km
+18:24:09.682: dumped 30 LIVE records to cache.
+18:29:09.778: dumped 30 LIVE records to cache.
+18:33:53.775: plane C07F02 entering
+18:34:09.871: dumped 30 LIVE records to cache.
+18:35:38.086: plane C07F02 leaving. call-sign: ?, active for 2 min, alt: 2498 m, dist: 2.5/- (EST) km
+18:39:09.979: dumped 30 LIVE records to cache.
+18:39:35.375: plane C07FBB entering
+18:39:35.642: plane C07FBB, call-sign: WJA280, "YYJ -> YYC" (Victoria -> Calgary, 174.287 ms).
+18:40:39.823: plane C07FBB leaving. call-sign: WJA280, active for 1 min, alt: 2528 m, dist: 1.5/- (EST) km
+18:44:10.083: dumped 31 LIVE records to cache.
+18:49:10.130: dumped 31 LIVE records to cache.
+18:54:10.222: dumped 31 LIVE records to cache.
+18:55:04.298: plane C067AE entering
+18:55:05.114: plane C067AE, call-sign: ACA216, "YVR -> YYC" (Vancouver -> Calgary, 196.298 ms).
+18:56:04.369: plane C067AE leaving. call-sign: ACA216, active for 1 min, alt: 2483 m, dist: 2.7/- (EST) km
+18:57:52.783: plane C04FF4 entering
+18:58:51.758: plane C04FF4 leaving. call-sign: ?, active for 59.2 s, alt: 2551 m, dist: -/- (EST) km
+18:59:10.327: dumped 32 LIVE records to cache.
+19:04:10.415: dumped 32 LIVE records to cache.
+19:09:10.514: dumped 32 LIVE records to cache.
+19:14:10.624: dumped 32 LIVE records to cache.
+19:15:38.832: rtlsdr_read_async(): rc: 0/31: A device attached to the system is not functioning.
+               
+19:15:38.846: Decoder statistics:
+19:15:38.846:   3051326 FIFO enqueue events (18.3/sec).
+19:15:38.846:   3051326 FIFO dequeue events (18.3/sec).
+19:15:38.846:         0 FIFO full events (0.00%).
+19:15:38.846:     4.4 M valid preambles.
+19:15:38.846:   660.1 M demodulated after phase correction.
+19:15:38.846:     43716 demodulated with 0 errors.
+19:15:38.846:      2420 with CRC okay.
+19:15:38.846:     39643 with CRC failure.
+19:15:38.846:      1418 messages with 1 bit errors fixed.
+19:15:38.846:       235 messages with 2 bit errors fixed.
+19:15:38.846:      1653 errors corrected (1418 + 235).
+19:15:38.846:      4073 total usable messages (2420 + 1653).
+19:15:38.846:        76 unrecognized ME types:
+                        25: 23 (0,1,2,3,4,5,6,7)
+                        26: 32 (0,1,2,3,4,5,6,7)
+                        27: 21 (0,1,3,4,5,6,7)
+               
+19:15:38.846: Aircrafts statistics:
+19:15:38.846:       972 unique aircrafts:
+19:15:38.846:         0 in CSV-file.
+19:15:38.846:         0 in BIN-file.
+19:15:38.846:       972 in SQL-file.
+               
+19:15:38.846: Airports statistics:
+19:15:38.846:    57421 CSV records in list.
+19:15:38.846:       32 API records in list (6 dead).
+19:15:38.846:       38 API requests sent. 38 received (HTTP 404: 6)
+19:15:38.846:        0 API records cached. Used 0 times.
+               
+19:15:38.846: Network statistics:
+19:15:38.846:   Raw TCP output (tcp://0.0.0.0:30002):
+19:15:38.846:     Nothing.
+               
+19:15:38.846:   SBS TCP output (tcp://0.0.0.0:30003):
+19:15:38.846:     Nothing.
+               
+19:15:38.847:   HTTP4 server (tcp://0.0.0.0:8080):
+19:15:38.847:     Nothing.
+               
+19:15:38.847:   HTTP6 server (tcp://[::]:8080):
+19:15:38.847:       428196 bytes sent.
+19:15:38.847:      1993413 bytes recv.
+19:15:38.847:         3190 HTTP GET requests received.
+19:15:38.847:            0 HTTP 301 replies sent.
+19:15:38.847:            0 HTTP 400 replies sent.
+19:15:38.847:            0 HTTP 404 replies sent.
+19:15:38.847:            0 HTTP/WebSocket upgrades.
+19:15:38.847:            0 HTP/TLS handshakes.
+19:15:38.847:           38 server connection "keep-alive".
+19:15:38.847:         3190 client connection "keep-alive".
+19:15:38.847:           15 client connections accepted.
+19:15:38.847:            0 client connections removed.
+19:15:38.847:            0 client connections unknown.
+19:15:38.847:            0 client(s) now.
+19:15:38.847:            1 unique client(s):
+                         [::1]
+               
+19:15:38.847:   DNS client (none):
+19:15:38.847:     Nothing.
+               
+19:15:38.847:   SBS TCP input (none):
+19:15:38.847:     nothing.
+               
+19:15:38.847:   Raw TCP input (tcp://0.0.0.0:30001):
+19:15:38.847:     nothing.
+               
+19:15:38.847:   RTL_TCP input (none):
+19:15:38.847:     nothing.
+               
+19:15:38.847:   WebSock client (none):
+19:15:38.847:     nothing.
+
+---------------------------------------------------------------------------------
+20:12:57.748: Starting: c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\dump1090.exe --net --interactive
+              Build info: Microsoft cl 19.44.35228, built on: 12 Sep 2026
+
+20:12:58.128: using Sqlite file: "c:\Users\kevin\Downloads\Dump1090-for-Windows-1.0.1-x64\aircraft-database.csv.sqlite".
+20:12:58.285: pair_content():
+              pair[1] -> fg:  7, bg:   1
+              pair[2] -> fg:  2, bg:   1
+              pair[3] -> fg:  4, bg:   1
+              pair[4] -> fg:  6, bg:   2
+              pair[5] -> fg: 15, bg:  27
+              pair[6] -> fg: 15, bg: 254
+20:12:58.302: Found 1 device(s):
+20:12:58.315: 0: Nooelec    NESDR Nano 3         SN: stx:1090:0 (currently selected)
+20:12:59.024: Supported gains: 0.0, 3.4, 6.8, 10.2, 13.7, 17.1, 20.7, 24.0, 27.8, 31.2, 34.6, 38.2, 41.6, 45.3, 48.8, 52.7.
+20:12:59.084: Tuner gain set to 53 dB.
+20:12:59.235: Tuned to 1090.000 MHz.
+20:12:59.235: Gain reported by device: 52.70 dB.
+20:12:59.249: Modes.rtlsdr.index:      0 (name: '<none>')
+              Modes.sdrplay.index:    -1 (name: '<none>')
+              Modes.sample_rate:      2.4 MS/s
+              Modes.rtltcp.remote:    <none>
+              Modes.selected_dev:     NESDR Nano 3 (Nooelec)
+              Modes.bytes_per_sample: 2
+              Modes.trailing_samples: 326
+              Modes.input_format:     1 / INPUT_UC8
+              Modes.DC_filter:        1
+              Modes.measure_noise:    1
+              Modes.phase_enhance:    0
+              Modes.demod_func:       demod_2400()
+              Modes.FIFO_bufs:        25
+              Modes.FIFO_acquire_ms:  25
+              Modes.FIFO_dequeue_ms:  25
+              Using converter:        convert_uc8_generic(), 'UC8, float path'
+
+20:12:59.352: Added 0 IPv4 and 0 IPv6 addresses to deny.
+              IPv4 DNS: udp://64.59.135.133:53
+              IPv6 DNS: udp://[2607:f8b0:400a:802::200e]:53
+20:12:59.379: Modes.home_pos: 114.1240000 W, 51.0320000 N, Modes.home_pos_hulc=0
+20:14:22.521: plane ABB007 entering
+20:17:33.122: plane ABB007 leaving. call-sign: ?, active for 4 min, alt: 11271 m, dist: 37.6/- (EST) km
+20:17:59.500: dumped 0 LIVE records to cache.
+20:22:59.714: dumped 0 LIVE records to cache.
+20:24:11.582: plane C02EC1 entering
+20:25:10.840: plane C02EC1 leaving. call-sign: ?, active for 1 min, alt: 12185 m, dist: -/- (EST) km
+20:25:24.872: plane C06627 entering
+20:27:59.922: dumped 0 LIVE records to cache.
+20:30:42.124: plane C06627, call-sign: CGMRU, ? -> ? (HTTP 404, 342.848 msec).
